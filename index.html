@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Off Duty — Interactive art for GitHub READMEs</title>
+  <meta name="description" content="57 interactive pieces for GitHub READMEs. Try one, then copy its Mermaid block into README.md.">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="vendor/mermaid.min.js"></script>
+  <script type="module" src="gallery.js"></script>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Off Duty</h1>
+      <p id="about">For GitHub READMEs</p>
+    </header>
+    <nav aria-label="Works"></nav>
+    <div id="stage" role="group" aria-live="polite"></div>
+    <footer>
+      <button id="source" disabled>Source</button>
+      <div class="pager">
+        <a id="prev" aria-label="Previous" aria-keyshortcuts="ArrowLeft">
+          <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M17 10H3m6.5-6.5L3 10l6.5 6.5"/></svg>
+        </a>
+        <a id="next" aria-label="Next" aria-keyshortcuts="ArrowRight">
+          <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h14M10.5 3.5 17 10l-6.5 6.5"/></svg>
+        </a>
+      </div>
+      <div class="links">
+        <button id="language" lang="zh-Hans">中文</button>
+        <a href="https://github.com/narmi924/off-duty">GitHub</a>
+      </div>
+    </footer>
+  </main>
+  <dialog aria-labelledby="filename">
+    <div class="toolbar">
+      <span id="filename"></span>
+      <button id="copy">Copy Markdown</button>
+      <button id="close" aria-label="Close">
+        <svg viewBox="0 0 20 20" aria-hidden="true"><path d="m4 4 12 12M16 4 4 16"/></svg>
+      </button>
+    </div>
+    <textarea readonly aria-label="Markdown" spellcheck="false" wrap="soft"></textarea>
+  </dialog>
+</body>
+</html>

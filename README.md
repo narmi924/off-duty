@@ -1,0 +1,29 @@
+# Off Duty
+
+English / [简体中文](README.zh-CN.md)
+
+[57 interactive pieces for GitHub READMEs](https://narmi924.github.io/off-duty/). Each fits in one Mermaid block.
+
+<p>
+  <a href="https://narmi924.github.io/off-duty/#mine"><img src="images/mine.png" width="32%" alt="Mine. A swarm of pointers spells MINE."></a>
+  <a href="https://narmi924.github.io/off-duty/#borrowed-light"><img src="images/borrowed-light.png" width="32%" alt="Borrowed light. The sun sets behind a mountain lake."></a>
+  <a href="https://narmi924.github.io/off-duty/#tonhalle"><img src="images/tonhalle.png" width="32%" alt="Tonhalle. Concentric arcs shift with your pointer."></a>
+</p>
+
+Open a piece, choose **Source → Copy Markdown**, and paste it into `README.md`. Try a mouse or trackpad. On [Mine.](https://narmi924.github.io/off-duty/#mine), hold the mouse button down when the cursors catch you.
+
+## How it works
+
+GitHub renders a Mermaid diagram as SVG. Inside it, an HTML label gives the drawing a surface. The diagram’s CSS responds to `:hover` and `:active` on small regions of that surface.
+
+In [A walk around the lake](https://narmi924.github.io/off-duty/#lake), 192 vertical strips map to 192 frames. Hover over strip 75 and CSS shows the third tile in the second row of sheet 3.
+
+[![A pointer moves across the strips. The selected tile on an 8 by 4 sprite sheet changes, revealing the corresponding film frame.](images/lake.svg)](works/lake.md)
+
+The [lake block](works/lake.md) loads my film and links to [my site](https://imranjan.cn). The other 56 pieces are self-contained.
+
+## Local preview
+
+Run `python -m http.server 8000` in this directory and open [localhost:8000](http://localhost:8000). The gallery uses [Mermaid 12.3.0](vendor/LICENSE). GitHub’s renderer can change, and the mobile app may show the source.
+
+[MIT](LICENSE) covers the code and Markdown blocks. The linked film and its stills are excluded.
