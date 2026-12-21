@@ -5,9 +5,9 @@
 [57 件能放进 GitHub README 的交互作品](https://narmi924.github.io/off-duty/)，每件只需一个 Mermaid 代码块。
 
 <p>
-  <a href="https://narmi924.github.io/off-duty/#mine"><img src="images/mine.png" width="32%" alt="鼠标归我。成群的光标拼出 MINE。"></a>
-  <a href="https://narmi924.github.io/off-duty/#borrowed-light"><img src="images/borrowed-light.png" width="32%" alt="借一天光。湖边群山间的落日。"></a>
-  <a href="https://narmi924.github.io/off-duty/#tonhalle"><img src="images/tonhalle.png" width="32%" alt="拱韵。随光标错动的同心圆弧。"></a>
+  <a href="https://narmi924.github.io/off-duty/#mine"><picture><source media="(prefers-reduced-motion: reduce)" srcset="images/mine.png"><img src="images/mine.svg" width="32%" alt="鼠标归我。拼成 MINE 的光标散开，露出一只小老鼠。"></picture></a>
+  <a href="https://narmi924.github.io/off-duty/#borrowed-light"><picture><source media="(prefers-reduced-motion: reduce)" srcset="images/borrowed-light.png"><img src="images/borrowed-light.svg" width="32%" alt="借一天光。群山间日落，流星掠过湖面上空，天又亮了。"></picture></a>
+  <a href="https://narmi924.github.io/off-duty/#sequins"><picture><source media="(prefers-reduced-motion: reduce)" srcset="images/sequins.png"><img src="images/sequins.svg" width="32%" alt="亮片。亮片逐个翻到黑面，写出 hi，再依次翻回。"></picture></a>
 </p>
 
 打开一件作品，点 **源码 → 复制 Markdown**，粘贴到 `README.md`。建议用鼠标或触控板。玩[《鼠标归我》](https://narmi924.github.io/off-duty/#mine)时，被围住了就按住鼠标。

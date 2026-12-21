@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 800 400" width="800" height="400">
+  <title>Mine. A swarm of pointers chases a mouse, then spells MINE again.</title>
+  <style>
+    .swarm use { transform:var(--home) }
+    .mouse { transform:translate(400px,204px) scale(0) }
+    @media (prefers-reduced-motion: no-preference) {
+      .swarm use { animation:gather 6.4s cubic-bezier(.4,0,.18,1) infinite }
+      .swarm { animation:chase 6.4s ease-in-out infinite }
+      .mouse { animation:peek 6.4s cubic-bezier(.25,.8,.4,1.25) infinite }
+      .eye { animation:wink 6.4s ease-in-out infinite; transform-origin:17px 3px }
+    }
+    @keyframes gather {
+      0%,17%,86%,100% { transform:var(--home) translateX(0) rotate(0) }
+      32%,47%,68%,73% { transform:translate(400px,200px) rotate(var(--a)) translateX(var(--r)) rotate(-48deg) }
+      54%,61% { transform:translate(400px,200px) rotate(var(--a)) translateX(calc(2 * var(--r) + 50px)) rotate(136deg) }
+    }
+    @keyframes chase {
+      0%,17%,48%,100% { transform:translate(0,0) }
+      29% { transform:translate(-144px,-18px) }
+      41% { transform:translate(127px,22px) }
+    }
+    @keyframes peek {
+      0%,49%,66%,100% { transform:translate(400px,204px) rotate(-12deg) scale(0) }
+      54%,61% { transform:translate(400px,204px) rotate(-12deg) scale(1) }
+    }
+    @keyframes wink {
+      0%,55%,59%,100% { transform:scaleY(1) }
+      57% { transform:scaleY(.08) }
+    }
+  </style>
+  <defs>
+    <path id="pointer" d="M-12-13.5 11.04-1.08 1.44 1.35 7.2 10.53 2.64 13.5 -2.88 3.78 -10.08 11.07Z"/>
+    <g id="arrow">
+      <use xlink:href="#pointer" x="1" y="2" fill="#ffd8aa"/>
+      <use xlink:href="#pointer"/>
+    </g>
+  </defs>
+  <rect width="800" height="400" fill="#ff522b"/>
+  <g fill="#1e1c1a" class="swarm">
+    <use xlink:href="#arrow" style="--home:translate(74px,111.5px) rotate(-9deg);--a:0deg;--r:31px;animation-delay:0ms"/>
+    <use xlink:href="#arrow" style="--home:translate(178px,111.5px) rotate(8deg);--a:137.5deg;--r:44px;animation-delay:3ms"/>
+    <use xlink:href="#arrow" style="--home:translate(74px,139.5px) rotate(5deg);--a:-85deg;--r:49px;animation-delay:6ms"/>
+    <use xlink:href="#arrow" style="--home:translate(100px,139.5px) rotate(4deg);--a:52.5deg;--r:54px;animation-delay:9ms"/>
+    <use xlink:href="#arrow" style="--home:translate(152px,139.5px) rotate(0deg);--a:-170deg;--r:57px;animation-delay:12ms"/>
+    <use xlink:href="#arrow" style="--home:translate(178px,139.5px) rotate(8deg);--a:-32.5deg;--r:60px;animation-delay:15ms"/>
+    <use xlink:href="#arrow" style="--home:translate(74px,167.5px) rotate(-4deg);--a:105deg;--r:63px;animation-delay:18ms"/>
+    <use xlink:href="#arrow" style="--home:translate(126px,167.5px) rotate(5deg);--a:-117.4deg;--r:65px;animation-delay:21ms"/>
+    <use xlink:href="#arrow" style="--home:translate(178px,167.5px) rotate(6deg);--a:20.1deg;--r:68px;animation-delay:24ms"/>
+    <use xlink:href="#arrow" style="--home:translate(74px,195.5px) rotate(-8deg);--a:157.6deg;--r:70px;animation-delay:27ms"/>
+    <use xlink:href="#arrow" style="--home:translate(126px,195.5px) rotate(7deg);--a:-64.9deg;--r:72px;animation-delay:30ms"/>
+    <use xlink:href="#arrow" style="--home:translate(178px,195.5px) rotate(-4deg);--a:72.6deg;--r:74px;animation-delay:33ms"/>
+    <use xlink:href="#arrow" style="--home:translate(74px,223.5px) rotate(2deg);--a:-149.9deg;--r:76px;animation-delay:36ms" fill="#fff8db"/>
+    <use xlink:href="#arrow" style="--home:translate(178px,223.5px) rotate(-6deg);--a:-12.4deg;--r:78px;animation-delay:39ms"/>
+    <use xlink:href="#arrow" style="--home:translate(74px,251.5px) rotate(7deg);--a:125.1deg;--r:80px;animation-delay:42ms"/>
+    <use xlink:href="#arrow" style="--home:translate(178px,251.5px) rotate(-5deg);--a:-97.4deg;--r:81px;animation-delay:45ms"/>
+    <use xlink:href="#arrow" style="--home:translate(74px,279.5px) rotate(-8deg);--a:40.1deg;--r:83px;animation-delay:48ms"/>
+    <use xlink:href="#arrow" style="--home:translate(178px,279.5px) rotate(4deg);--a:177.6deg;--r:85px;animation-delay:51ms"/>
+    <use xlink:href="#arrow" style="--home:translate(230px,111.5px) rotate(7deg);--a:-44.9deg;--r:86px;animation-delay:54ms"/>
+    <use xlink:href="#arrow" style="--home:translate(256px,111.5px) rotate(-8deg);--a:92.7deg;--r:88px;animation-delay:57ms"/>
+    <use xlink:href="#arrow" style="--home:translate(282px,111.5px) rotate(9deg);--a:-129.8deg;--r:89px;animation-delay:60ms"/>
+    <use xlink:href="#arrow" style="--home:translate(308px,111.5px) rotate(0deg);--a:7.7deg;--r:91px;animation-delay:63ms"/>
+    <use xlink:href="#arrow" style="--home:translate(334px,111.5px) rotate(2deg);--a:145.2deg;--r:92px;animation-delay:66ms"/>
+    <use xlink:href="#arrow" style="--home:translate(282px,139.5px) rotate(3deg);--a:-77.3deg;--r:93px;animation-delay:69ms"/>
+    <use xlink:href="#arrow" style="--home:translate(282px,167.5px) rotate(-9deg);--a:60.2deg;--r:95px;animation-delay:72ms"/>
+    <use xlink:href="#arrow" style="--home:translate(282px,195.5px) rotate(8deg);--a:-162.3deg;--r:96px;animation-delay:75ms" fill="#fff8db"/>
+    <use xlink:href="#arrow" style="--home:translate(282px,223.5px) rotate(-2deg);--a:-24.8deg;--r:97px;animation-delay:78ms"/>
+    <use xlink:href="#arrow" style="--home:translate(282px,251.5px) rotate(0deg);--a:112.7deg;--r:99px;animation-delay:81ms"/>
+    <use xlink:href="#arrow" style="--home:translate(230px,279.5px) rotate(6deg);--a:-109.8deg;--r:100px;animation-delay:84ms"/>
+    <use xlink:href="#arrow" style="--home:translate(256px,279.5px) rotate(6deg);--a:27.7deg;--r:101px;animation-delay:87ms"/>
+    <use xlink:href="#arrow" style="--home:translate(282px,279.5px) rotate(6deg);--a:165.2deg;--r:102px;animation-delay:90ms"/>
+    <use xlink:href="#arrow" style="--home:translate(308px,279.5px) rotate(-3deg);--a:-57.3deg;--r:103px;animation-delay:93ms"/>
+    <use xlink:href="#arrow" style="--home:translate(334px,279.5px) rotate(7deg);--a:80.3deg;--r:105px;animation-delay:96ms"/>
+    <use xlink:href="#arrow" style="--home:translate(386px,111.5px) rotate(-3deg);--a:-142.2deg;--r:106px;animation-delay:99ms"/>
+    <use xlink:href="#arrow" style="--home:translate(490px,111.5px) rotate(9deg);--a:-4.7deg;--r:107px;animation-delay:102ms"/>
+    <use xlink:href="#arrow" style="--home:translate(386px,139.5px) rotate(7deg);--a:132.8deg;--r:108px;animation-delay:105ms"/>
+    <use xlink:href="#arrow" style="--home:translate(412px,139.5px) rotate(1deg);--a:-89.7deg;--r:109px;animation-delay:108ms"/>
+    <use xlink:href="#arrow" style="--home:translate(490px,139.5px) rotate(6deg);--a:47.8deg;--r:110px;animation-delay:111ms"/>
+    <use xlink:href="#arrow" style="--home:translate(386px,167.5px) rotate(-6deg);--a:-174.7deg;--r:111px;animation-delay:114ms" fill="#fff8db"/>
+    <use xlink:href="#arrow" style="--home:translate(412px,167.5px) rotate(-5deg);--a:-37.2deg;--r:112px;animation-delay:117ms"/>
+    <use xlink:href="#arrow" style="--home:translate(490px,167.5px) rotate(0deg);--a:100.3deg;--r:113px;animation-delay:120ms"/>
+    <use xlink:href="#arrow" style="--home:translate(386px,195.5px) rotate(-2deg);--a:-122.2deg;--r:114px;animation-delay:123ms"/>
+    <use xlink:href="#arrow" style="--home:translate(438px,195.5px) rotate(5deg);--a:15.3deg;--r:115px;animation-delay:126ms"/>
+    <use xlink:href="#arrow" style="--home:translate(490px,195.5px) rotate(1deg);--a:152.8deg;--r:116px;animation-delay:129ms"/>
+    <use xlink:href="#arrow" style="--home:translate(386px,223.5px) rotate(-4deg);--a:-69.6deg;--r:117px;animation-delay:132ms"/>
+    <use xlink:href="#arrow" style="--home:translate(464px,223.5px) rotate(2deg);--a:67.9deg;--r:118px;animation-delay:135ms"/>
+    <use xlink:href="#arrow" style="--home:translate(490px,223.5px) rotate(0deg);--a:-154.6deg;--r:119px;animation-delay:138ms"/>
+    <use xlink:href="#arrow" style="--home:translate(386px,251.5px) rotate(0deg);--a:-17.1deg;--r:120px;animation-delay:141ms"/>
+    <use xlink:href="#arrow" style="--home:translate(464px,251.5px) rotate(6deg);--a:120.4deg;--r:121px;animation-delay:144ms"/>
+    <use xlink:href="#arrow" style="--home:translate(490px,251.5px) rotate(4deg);--a:-102.1deg;--r:122px;animation-delay:147ms"/>
+    <use xlink:href="#arrow" style="--home:translate(386px,279.5px) rotate(5deg);--a:35.4deg;--r:123px;animation-delay:150ms"/>
+    <use xlink:href="#arrow" style="--home:translate(490px,279.5px) rotate(0deg);--a:172.9deg;--r:124px;animation-delay:153ms" fill="#fff8db"/>
+    <use xlink:href="#arrow" style="--home:translate(542px,111.5px) rotate(2deg);--a:-49.6deg;--r:125px;animation-delay:156ms"/>
+    <use xlink:href="#arrow" style="--home:translate(568px,111.5px) rotate(-9deg);--a:87.9deg;--r:126px;animation-delay:159ms"/>
+    <use xlink:href="#arrow" style="--home:translate(594px,111.5px) rotate(3deg);--a:-134.6deg;--r:127px;animation-delay:162ms"/>
+    <use xlink:href="#arrow" style="--home:translate(620px,111.5px) rotate(-6deg);--a:2.9deg;--r:127px;animation-delay:165ms"/>
+    <use xlink:href="#arrow" style="--home:translate(646px,111.5px) rotate(-4deg);--a:140.4deg;--r:128px;animation-delay:168ms"/>
+    <use xlink:href="#arrow" style="--home:translate(542px,139.5px) rotate(3deg);--a:-82deg;--r:129px;animation-delay:171ms"/>
+    <use xlink:href="#arrow" style="--home:translate(542px,167.5px) rotate(4deg);--a:55.5deg;--r:130px;animation-delay:174ms"/>
+    <use xlink:href="#arrow" style="--home:translate(542px,195.5px) rotate(0deg);--a:-167deg;--r:131px;animation-delay:177ms"/>
+    <use xlink:href="#arrow" style="--home:translate(568px,195.5px) rotate(-3deg);--a:-29.5deg;--r:132px;animation-delay:180ms"/>
+    <use xlink:href="#arrow" style="--home:translate(594px,195.5px) rotate(7deg);--a:108deg;--r:133px;animation-delay:183ms"/>
+    <use xlink:href="#arrow" style="--home:translate(620px,195.5px) rotate(9deg);--a:-114.5deg;--r:133px;animation-delay:186ms"/>
+    <use xlink:href="#arrow" style="--home:translate(542px,223.5px) rotate(-8deg);--a:23deg;--r:134px;animation-delay:189ms"/>
+    <use xlink:href="#arrow" style="--home:translate(542px,251.5px) rotate(5deg);--a:160.5deg;--r:135px;animation-delay:192ms" fill="#fff8db"/>
+    <use xlink:href="#arrow" style="--home:translate(542px,279.5px) rotate(8deg);--a:-62deg;--r:136px;animation-delay:195ms"/>
+    <use xlink:href="#arrow" style="--home:translate(568px,279.5px) rotate(-5deg);--a:75.5deg;--r:137px;animation-delay:198ms"/>
+    <use xlink:href="#arrow" style="--home:translate(594px,279.5px) rotate(-4deg);--a:-147deg;--r:137px;animation-delay:201ms"/>
+    <use xlink:href="#arrow" style="--home:translate(620px,279.5px) rotate(-5deg);--a:-9.5deg;--r:138px;animation-delay:204ms"/>
+    <use xlink:href="#arrow" style="--home:translate(646px,279.5px) rotate(4deg);--a:128.1deg;--r:139px;animation-delay:207ms"/>
+    <use xlink:href="#arrow" style="--home:translate(698px,251.5px) rotate(1deg);--a:-94.4deg;--r:140px;animation-delay:210ms"/>
+    <use xlink:href="#arrow" style="--home:translate(724px,251.5px) rotate(8deg);--a:43.1deg;--r:141px;animation-delay:213ms"/>
+    <use xlink:href="#arrow" style="--home:translate(698px,279.5px) rotate(-5deg);--a:-179.4deg;--r:141px;animation-delay:216ms"/>
+    <use xlink:href="#arrow" style="--home:translate(724px,279.5px) rotate(-6deg);--a:-41.9deg;--r:142px;animation-delay:219ms"/>
+  </g>
+  <g class="mouse" fill="#1e1c1a">
+    <g fill="#fe9579" stroke="#1e1c1a" stroke-width="10">
+      <circle cx="-33" cy="-31" r="17"/><circle cx="33" cy="-31" r="17"/>
+    </g>
+    <path d="M-47 4C-47-24-27-40 0-40S47-24 47 4C47 28 30 39 0 39S-47 28-47 4"/>
+    <g fill="#fff6db">
+      <ellipse cx="-17" cy="3" rx="5" ry="8"/>
+      <ellipse class="eye" cx="17" cy="3" rx="5" ry="8"/>
+    </g>
+    <path fill="#ff8864" d="M-10 13C-10 7 10 7 10 13Q10 21 0 21T-10 13"/>
+    <path d="M-21 13l-33-5m33 12-33 3m75-10 33-5M21 20l33 3" stroke="#fff8dc" stroke-width="2"/>
+  </g>
+</svg>

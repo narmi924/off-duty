@@ -5,9 +5,9 @@ English / [简体中文](README.zh-CN.md)
 [57 interactive pieces for GitHub READMEs](https://narmi924.github.io/off-duty/). Each fits in one Mermaid block.
 
 <p>
-  <a href="https://narmi924.github.io/off-duty/#mine"><img src="images/mine.png" width="32%" alt="Mine. A swarm of pointers spells MINE."></a>
-  <a href="https://narmi924.github.io/off-duty/#borrowed-light"><img src="images/borrowed-light.png" width="32%" alt="Borrowed light. The sun sets behind a mountain lake."></a>
-  <a href="https://narmi924.github.io/off-duty/#tonhalle"><img src="images/tonhalle.png" width="32%" alt="Tonhalle. Concentric arcs shift with your pointer."></a>
+  <a href="https://narmi924.github.io/off-duty/#mine"><picture><source media="(prefers-reduced-motion: reduce)" srcset="images/mine.png"><img src="images/mine.svg" width="32%" alt="Mine. The pointers in MINE scatter to reveal a mouse."></picture></a>
+  <a href="https://narmi924.github.io/off-duty/#borrowed-light"><picture><source media="(prefers-reduced-motion: reduce)" srcset="images/borrowed-light.png"><img src="images/borrowed-light.svg" width="32%" alt="Borrowed light. The sun sets over a mountain lake. Meteors cross the sky before dawn."></picture></a>
+  <a href="https://narmi924.github.io/off-duty/#sequins"><picture><source media="(prefers-reduced-motion: reduce)" srcset="images/sequins.png"><img src="images/sequins.svg" width="32%" alt="Sequins. The sequins flip to spell hi, then turn back in the same order."></picture></a>
 </p>
 
 Open a piece, choose **Source → Copy Markdown**, and paste it into `README.md`. Try a mouse or trackpad. On [Mine.](https://narmi924.github.io/off-duty/#mine), hold the mouse button down when the cursors catch you.

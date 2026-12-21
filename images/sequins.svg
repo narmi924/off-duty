@@ -1,0 +1,334 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 760 380" width="760" height="380">
+  <title>Sequins. The sequins flip to spell hi, then turn back in the same order.</title>
+  <defs>
+    <radialGradient id="silk" cx=".42" cy=".3" r=".7">
+      <stop stop-color="#fffdf8"/><stop offset=".46" stop-color="#f1ece2"/><stop offset="1" stop-color="#d9d2c5"/>
+    </radialGradient>
+    <radialGradient id="jet" cx=".4" cy=".68" r=".7">
+      <stop stop-color="#5b5750"/><stop offset=".52" stop-color="#1d1b18"/><stop offset="1" stop-color="#0b0a09"/>
+    </radialGradient>
+    <g id="front">
+      <circle r="12.3" cy="1.2" opacity=".085"/>
+      <circle r="11.5" fill="url(#silk)"/>
+      <circle r="1.6" cy="-7.3" fill="#b9b2a4"/>
+    </g>
+    <g id="back">
+      <circle r="12.3" cy="1.2" opacity=".12"/>
+      <circle r="11.5" fill="url(#jet)"/>
+      <circle r="1.6" cy="7.3"/>
+    </g>
+    <g id="five"><use xlink:href="#front"/><use xlink:href="#front" x="20"/><use xlink:href="#front" x="40"/><use xlink:href="#front" x="60"/><use xlink:href="#front" x="80"/></g>
+    <g id="ten"><use xlink:href="#five"/><use xlink:href="#five" x="100"/></g>
+    <g id="row"><use xlink:href="#ten"/><use xlink:href="#ten" x="200"/><use xlink:href="#ten" x="400"/><use xlink:href="#ten" x="600"/></g>
+  </defs>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .stroke > use[x] { animation:flip 4.8s cubic-bezier(.2,1.33,.45,1) infinite }
+      .stroke > use.cross { animation-name:cross }
+    }
+    @keyframes flip {
+      0%,61.25%,100% { transform:scaleY(0) }
+      7.08%,54.17% { transform:scaleY(1); animation-timing-function:ease-in-out }
+    }
+    @keyframes cross {
+      0%,72.25%,100% { transform:scaleY(0) }
+      7.08%,65.17% { transform:scaleY(1); animation-timing-function:ease-in-out }
+    }
+  </style>
+  <rect width="760" height="380" fill="#d8d2c6"/>
+  <g class="stroke" transform="translate(-20 0)">
+    <use xlink:href="#row"/>
+  </g>
+  <g class="stroke" transform="translate(-10 17)">
+    <use xlink:href="#row"/>
+  </g>
+  <g class="stroke" transform="translate(-20 34)">
+    <use xlink:href="#row"/>
+  </g>
+  <g class="stroke" transform="translate(-10 51)">
+    <use xlink:href="#row"/>
+    <use xlink:href="#back" x="260" style="animation-delay:-6483ms"/>
+    <use xlink:href="#back" x="280" style="animation-delay:-6506ms"/>
+    <use xlink:href="#back" x="300" style="animation-delay:-6527ms"/>
+    <use xlink:href="#back" x="320" style="animation-delay:-6545ms"/>
+    <use xlink:href="#back" x="340" style="animation-delay:-6545ms"/>
+    <use xlink:href="#back" x="360" style="animation-delay:-6545ms"/>
+  </g>
+  <g class="stroke" transform="translate(-20 68)">
+    <use xlink:href="#row"/>
+    <use xlink:href="#back" x="260" style="animation-delay:-6470ms"/>
+    <use xlink:href="#back" x="280" style="animation-delay:-6476ms"/>
+    <use xlink:href="#back" x="300" style="animation-delay:-6476ms"/>
+    <use xlink:href="#back" x="320" style="animation-delay:-6476ms"/>
+    <use xlink:href="#back" x="340" style="animation-delay:-6564ms"/>
+    <use xlink:href="#back" x="360" style="animation-delay:-6564ms"/>
+    <use xlink:href="#back" x="380" style="animation-delay:-6564ms"/>
+  </g>
+  <g class="stroke" transform="translate(-10 85)">
+    <use xlink:href="#row"/>
+    <use xlink:href="#back" x="240" style="animation-delay:-6449ms"/>
+    <use xlink:href="#back" x="260" style="animation-delay:-6449ms"/>
+    <use xlink:href="#back" x="280" style="animation-delay:-6449ms"/>
+    <use xlink:href="#back" x="320" style="animation-delay:-6585ms"/>
+    <use xlink:href="#back" x="340" style="animation-delay:-6585ms"/>
+    <use xlink:href="#back" x="360" style="animation-delay:-6585ms"/>
+    <use xlink:href="#back" x="500" style="animation-delay:-4963ms"/>
+    <use xlink:href="#back" x="520" style="animation-delay:-4963ms"/>
+    <use xlink:href="#back" x="540" style="animation-delay:-4963ms"/>
+  </g>
+  <g class="stroke" transform="translate(-20 102)">
+    <use xlink:href="#row"/>
+    <use xlink:href="#back" x="240" style="animation-delay:-6425ms"/>
+    <use xlink:href="#back" x="260" style="animation-delay:-6425ms"/>
+    <use xlink:href="#back" x="280" style="animation-delay:-6425ms"/>
+    <use xlink:href="#back" x="320" style="animation-delay:-6608ms"/>
+    <use xlink:href="#back" x="340" style="animation-delay:-6608ms"/>
+    <use xlink:href="#back" x="360" style="animation-delay:-6608ms"/>
+    <use xlink:href="#back" x="380" style="animation-delay:-6586ms"/>
+    <use xlink:href="#back" x="520" style="animation-delay:-4934ms"/>
+    <use xlink:href="#back" x="540" style="animation-delay:-4934ms"/>
+    <use xlink:href="#back" x="560" style="animation-delay:-4934ms"/>
+  </g>
+  <g class="stroke" transform="translate(-10 119)">
+    <use xlink:href="#row"/>
+    <use xlink:href="#back" x="220" style="animation-delay:-6404ms"/>
+    <use xlink:href="#back" x="240" style="animation-delay:-6404ms"/>
+    <use xlink:href="#back" x="260" style="animation-delay:-6404ms"/>
+    <use xlink:href="#back" x="280" style="animation-delay:-6635ms"/>
+    <use xlink:href="#back" x="300" style="animation-delay:-6635ms"/>
+    <use xlink:href="#back" x="320" style="animation-delay:-6635ms"/>
+    <use xlink:href="#back" x="340" style="animation-delay:-6633ms"/>
+    <use xlink:href="#back" x="780" style="animation-delay:-5105ms"/>
+  </g>
+  <g class="stroke" transform="translate(-20 136)">
+    <use xlink:href="#row"/>
+    <use xlink:href="#back" x="220" style="animation-delay:-6381ms"/>
+    <use xlink:href="#back" x="240" style="animation-delay:-6381ms"/>
+    <use xlink:href="#back" x="260" style="animation-delay:-6381ms"/>
+    <use xlink:href="#back" x="280" style="animation-delay:-6664ms"/>
+    <use xlink:href="#back" x="300" style="animation-delay:-6664ms"/>
+    <use xlink:href="#back" x="320" style="animation-delay:-6664ms"/>
+    <use xlink:href="#back" x="340" style="animation-delay:-6647ms"/>
+    <use xlink:href="#back" x="760" style="animation-delay:-5135ms"/>
+    <use xlink:href="#back" x="780" style="animation-delay:-5135ms"/>
+  </g>
+  <g class="stroke" transform="translate(-10 153)">
+    <use xlink:href="#row"/>
+    <use xlink:href="#back" x="200" style="animation-delay:-6362ms"/>
+    <use xlink:href="#back" x="220" style="animation-delay:-6362ms"/>
+    <use xlink:href="#back" x="240" style="animation-delay:-6693ms"/>
+    <use xlink:href="#back" x="260" style="animation-delay:-6693ms"/>
+    <use xlink:href="#back" x="280" style="animation-delay:-6693ms"/>
+    <use xlink:href="#back" x="300" style="animation-delay:-6687ms"/>
+    <use xlink:href="#back" x="740" style="animation-delay:-5165ms"/>
+    <use xlink:href="#back" x="760" style="animation-delay:-5165ms"/>
+    <use xlink:href="#back" x="780" style="animation-delay:-5165ms"/>
+  </g>
+  <g class="stroke" transform="translate(-20 170)">
+    <use xlink:href="#row"/>
+    <use xlink:href="#back" x="200" style="animation-delay:-6341ms"/>
+    <use xlink:href="#back" x="220" style="animation-delay:-6341ms"/>
+    <use xlink:href="#back" x="240" class="cross" style="animation-delay:-6727ms"/>
+    <use xlink:href="#back" x="260" style="animation-delay:-6727ms"/>
+    <use xlink:href="#back" x="280" style="animation-delay:-6727ms"/>
+    <use xlink:href="#back" x="300" class="cross" style="animation-delay:-6702ms"/>
+    <use xlink:href="#back" x="320" style="animation-delay:-5963ms"/>
+    <use xlink:href="#back" x="340" style="animation-delay:-5963ms"/>
+    <use xlink:href="#back" x="360" style="animation-delay:-5950ms"/>
+    <use xlink:href="#back" x="480" style="animation-delay:-5629ms"/>
+    <use xlink:href="#back" x="500" style="animation-delay:-5629ms"/>
+    <use xlink:href="#back" x="520" style="animation-delay:-5629ms"/>
+    <use xlink:href="#back" x="720" style="animation-delay:-5194ms"/>
+    <use xlink:href="#back" x="740" style="animation-delay:-5194ms"/>
+    <use xlink:href="#back" x="760" style="animation-delay:-5194ms"/>
+    <use xlink:href="#back" x="780" style="animation-delay:-5187ms"/>
+  </g>
+  <g class="stroke" transform="translate(-10 187)">
+    <use xlink:href="#row"/>
+    <use xlink:href="#back" x="180" class="cross" style="animation-delay:-6765ms"/>
+    <use xlink:href="#back" x="200" class="cross" style="animation-delay:-6765ms"/>
+    <use xlink:href="#back" x="220" class="cross" style="animation-delay:-6765ms"/>
+    <use xlink:href="#back" x="240" style="animation-delay:-6763ms"/>
+    <use xlink:href="#back" x="260" style="animation-delay:-6738ms"/>
+    <use xlink:href="#back" x="280" style="animation-delay:-5987ms"/>
+    <use xlink:href="#back" x="300" style="animation-delay:-5987ms"/>
+    <use xlink:href="#back" x="320" style="animation-delay:-5987ms"/>
+    <use xlink:href="#back" x="340" style="animation-delay:-5964ms"/>
+    <use xlink:href="#back" x="360" style="animation-delay:-5930ms"/>
+    <use xlink:href="#back" x="460" style="animation-delay:-5654ms"/>
+    <use xlink:href="#back" x="480" style="animation-delay:-5654ms"/>
+    <use xlink:href="#back" x="500" style="animation-delay:-5654ms"/>
+    <use xlink:href="#back" x="700" style="animation-delay:-5227ms"/>
+    <use xlink:href="#back" x="720" style="animation-delay:-5227ms"/>
+    <use xlink:href="#back" x="740" style="animation-delay:-5227ms"/>
+    <use xlink:href="#back" x="760" style="animation-delay:-5200ms"/>
+  </g>
+  <g class="stroke" transform="translate(-20 204)">
+    <use xlink:href="#row"/>
+    <use xlink:href="#back" x="160" style="animation-delay:-6807ms"/>
+    <use xlink:href="#back" x="180" class="cross" style="animation-delay:-6807ms"/>
+    <use xlink:href="#back" x="200" class="cross" style="animation-delay:-6807ms"/>
+    <use xlink:href="#back" x="220" class="cross" style="animation-delay:-6800ms"/>
+    <use xlink:href="#back" x="240" class="cross" style="animation-delay:-6777ms"/>
+    <use xlink:href="#back" x="280" style="animation-delay:-6008ms"/>
+    <use xlink:href="#back" x="300" style="animation-delay:-6008ms"/>
+    <use xlink:href="#back" x="320" style="animation-delay:-6008ms"/>
+    <use xlink:href="#back" x="340" style="animation-delay:-5911ms"/>
+    <use xlink:href="#back" x="360" style="animation-delay:-5911ms"/>
+    <use xlink:href="#back" x="440" style="animation-delay:-5680ms"/>
+    <use xlink:href="#back" x="460" style="animation-delay:-5680ms"/>
+    <use xlink:href="#back" x="480" style="animation-delay:-5680ms"/>
+    <use xlink:href="#back" x="500" style="animation-delay:-5673ms"/>
+    <use xlink:href="#back" x="680" style="animation-delay:-5258ms"/>
+    <use xlink:href="#back" x="700" style="animation-delay:-5258ms"/>
+    <use xlink:href="#back" x="720" style="animation-delay:-5258ms"/>
+    <use xlink:href="#back" x="740" style="animation-delay:-5241ms"/>
+  </g>
+  <g class="stroke" transform="translate(-10 221)">
+    <use xlink:href="#row"/>
+    <use xlink:href="#back" x="120" style="animation-delay:-6856ms"/>
+    <use xlink:href="#back" x="140" style="animation-delay:-6856ms"/>
+    <use xlink:href="#back" x="160" style="animation-delay:-6856ms"/>
+    <use xlink:href="#back" x="180" class="cross" style="animation-delay:-6835ms"/>
+    <use xlink:href="#back" x="200" class="cross" style="animation-delay:-6811ms"/>
+    <use xlink:href="#back" x="220" style="animation-delay:-6283ms"/>
+    <use xlink:href="#back" x="260" style="animation-delay:-6031ms"/>
+    <use xlink:href="#back" x="280" style="animation-delay:-6031ms"/>
+    <use xlink:href="#back" x="300" style="animation-delay:-6031ms"/>
+    <use xlink:href="#back" x="320" style="animation-delay:-5893ms"/>
+    <use xlink:href="#back" x="340" style="animation-delay:-5893ms"/>
+    <use xlink:href="#back" x="360" style="animation-delay:-5893ms"/>
+    <use xlink:href="#back" x="420" style="animation-delay:-5703ms"/>
+    <use xlink:href="#back" x="440" style="animation-delay:-5703ms"/>
+    <use xlink:href="#back" x="460" style="animation-delay:-5703ms"/>
+    <use xlink:href="#back" x="480" style="animation-delay:-5690ms"/>
+    <use xlink:href="#back" x="640" style="animation-delay:-5293ms"/>
+    <use xlink:href="#back" x="660" style="animation-delay:-5293ms"/>
+    <use xlink:href="#back" x="680" style="animation-delay:-5293ms"/>
+    <use xlink:href="#back" x="700" style="animation-delay:-5280ms"/>
+  </g>
+  <g class="stroke" transform="translate(-20 238)">
+    <use xlink:href="#row"/>
+    <use xlink:href="#back" x="60" style="animation-delay:-6923ms"/>
+    <use xlink:href="#back" x="80" style="animation-delay:-6923ms"/>
+    <use xlink:href="#back" x="100" style="animation-delay:-6923ms"/>
+    <use xlink:href="#back" x="120" style="animation-delay:-6914ms"/>
+    <use xlink:href="#back" x="140" style="animation-delay:-6891ms"/>
+    <use xlink:href="#back" x="160" style="animation-delay:-6870ms"/>
+    <use xlink:href="#back" x="180" style="animation-delay:-6264ms"/>
+    <use xlink:href="#back" x="200" style="animation-delay:-6264ms"/>
+    <use xlink:href="#back" x="220" style="animation-delay:-6264ms"/>
+    <use xlink:href="#back" x="260" style="animation-delay:-6053ms"/>
+    <use xlink:href="#back" x="280" style="animation-delay:-6053ms"/>
+    <use xlink:href="#back" x="300" style="animation-delay:-6053ms"/>
+    <use xlink:href="#back" x="340" style="animation-delay:-5875ms"/>
+    <use xlink:href="#back" x="360" style="animation-delay:-5875ms"/>
+    <use xlink:href="#back" x="380" style="animation-delay:-5875ms"/>
+    <use xlink:href="#back" x="420" style="animation-delay:-5729ms"/>
+    <use xlink:href="#back" x="440" style="animation-delay:-5729ms"/>
+    <use xlink:href="#back" x="460" style="animation-delay:-5729ms"/>
+    <use xlink:href="#back" x="480" style="animation-delay:-5706ms"/>
+    <use xlink:href="#back" x="500" style="animation-delay:-5565ms"/>
+    <use xlink:href="#back" x="620" style="animation-delay:-5330ms"/>
+    <use xlink:href="#back" x="640" style="animation-delay:-5330ms"/>
+    <use xlink:href="#back" x="660" style="animation-delay:-5330ms"/>
+    <use xlink:href="#back" x="680" style="animation-delay:-5316ms"/>
+  </g>
+  <g class="stroke" transform="translate(-10 255)">
+    <use xlink:href="#row"/>
+    <use xlink:href="#back" x="0" style="animation-delay:-7030ms"/>
+    <use xlink:href="#back" x="20" style="animation-delay:-7012ms"/>
+    <use xlink:href="#back" x="40" style="animation-delay:-6991ms"/>
+    <use xlink:href="#back" x="60" style="animation-delay:-6970ms"/>
+    <use xlink:href="#back" x="80" style="animation-delay:-6948ms"/>
+    <use xlink:href="#back" x="100" style="animation-delay:-6925ms"/>
+    <use xlink:href="#back" x="160" style="animation-delay:-6245ms"/>
+    <use xlink:href="#back" x="180" style="animation-delay:-6245ms"/>
+    <use xlink:href="#back" x="200" style="animation-delay:-6245ms"/>
+    <use xlink:href="#back" x="240" style="animation-delay:-6073ms"/>
+    <use xlink:href="#back" x="260" style="animation-delay:-6073ms"/>
+    <use xlink:href="#back" x="280" style="animation-delay:-6073ms"/>
+    <use xlink:href="#back" x="320" style="animation-delay:-5856ms"/>
+    <use xlink:href="#back" x="340" style="animation-delay:-5856ms"/>
+    <use xlink:href="#back" x="360" style="animation-delay:-5856ms"/>
+    <use xlink:href="#back" x="380" style="animation-delay:-5757ms"/>
+    <use xlink:href="#back" x="400" style="animation-delay:-5757ms"/>
+    <use xlink:href="#back" x="420" style="animation-delay:-5757ms"/>
+    <use xlink:href="#back" x="440" style="animation-delay:-5753ms"/>
+    <use xlink:href="#back" x="460" style="animation-delay:-5547ms"/>
+    <use xlink:href="#back" x="480" style="animation-delay:-5547ms"/>
+    <use xlink:href="#back" x="580" style="animation-delay:-5373ms"/>
+    <use xlink:href="#back" x="600" style="animation-delay:-5373ms"/>
+    <use xlink:href="#back" x="620" style="animation-delay:-5373ms"/>
+    <use xlink:href="#back" x="640" style="animation-delay:-5353ms"/>
+  </g>
+  <g class="stroke" transform="translate(-20 272)">
+    <use xlink:href="#row"/>
+    <use xlink:href="#back" x="180" style="animation-delay:-6228ms"/>
+    <use xlink:href="#back" x="200" style="animation-delay:-6228ms"/>
+    <use xlink:href="#back" x="220" style="animation-delay:-6228ms"/>
+    <use xlink:href="#back" x="240" style="animation-delay:-6096ms"/>
+    <use xlink:href="#back" x="260" style="animation-delay:-6096ms"/>
+    <use xlink:href="#back" x="280" style="animation-delay:-6096ms"/>
+    <use xlink:href="#back" x="340" style="animation-delay:-5837ms"/>
+    <use xlink:href="#back" x="360" style="animation-delay:-5837ms"/>
+    <use xlink:href="#back" x="380" style="animation-delay:-5837ms"/>
+    <use xlink:href="#back" x="400" style="animation-delay:-5814ms"/>
+    <use xlink:href="#back" x="420" style="animation-delay:-5791ms"/>
+    <use xlink:href="#back" x="440" style="animation-delay:-5766ms"/>
+    <use xlink:href="#back" x="460" style="animation-delay:-5529ms"/>
+    <use xlink:href="#back" x="480" style="animation-delay:-5529ms"/>
+    <use xlink:href="#back" x="500" style="animation-delay:-5529ms"/>
+    <use xlink:href="#back" x="540" style="animation-delay:-5425ms"/>
+    <use xlink:href="#back" x="560" style="animation-delay:-5425ms"/>
+    <use xlink:href="#back" x="580" style="animation-delay:-5425ms"/>
+    <use xlink:href="#back" x="600" style="animation-delay:-5411ms"/>
+    <use xlink:href="#back" x="620" style="animation-delay:-5389ms"/>
+  </g>
+  <g class="stroke" transform="translate(-10 289)">
+    <use xlink:href="#row"/>
+    <use xlink:href="#back" x="160" style="animation-delay:-6209ms"/>
+    <use xlink:href="#back" x="180" style="animation-delay:-6209ms"/>
+    <use xlink:href="#back" x="200" style="animation-delay:-6209ms"/>
+    <use xlink:href="#back" x="220" style="animation-delay:-6120ms"/>
+    <use xlink:href="#back" x="240" style="animation-delay:-6120ms"/>
+    <use xlink:href="#back" x="260" style="animation-delay:-6114ms"/>
+    <use xlink:href="#back" x="340" style="animation-delay:-5813ms"/>
+    <use xlink:href="#back" x="360" style="animation-delay:-5813ms"/>
+    <use xlink:href="#back" x="380" style="animation-delay:-5813ms"/>
+    <use xlink:href="#back" x="400" style="animation-delay:-5803ms"/>
+    <use xlink:href="#back" x="460" style="animation-delay:-5505ms"/>
+    <use xlink:href="#back" x="480" style="animation-delay:-5505ms"/>
+    <use xlink:href="#back" x="500" style="animation-delay:-5505ms"/>
+    <use xlink:href="#back" x="520" style="animation-delay:-5489ms"/>
+    <use xlink:href="#back" x="540" style="animation-delay:-5467ms"/>
+    <use xlink:href="#back" x="560" style="animation-delay:-5445ms"/>
+  </g>
+  <g class="stroke" transform="translate(-20 306)">
+    <use xlink:href="#row"/>
+    <use xlink:href="#back" x="180" style="animation-delay:-6191ms"/>
+    <use xlink:href="#back" x="200" style="animation-delay:-6191ms"/>
+    <use xlink:href="#back" x="220" style="animation-delay:-6191ms"/>
+    <use xlink:href="#back" x="240" style="animation-delay:-6145ms"/>
+    <use xlink:href="#back" x="260" style="animation-delay:-6130ms"/>
+  </g>
+  <g class="stroke" transform="translate(-10 323)">
+    <use xlink:href="#row"/>
+    <use xlink:href="#back" x="160" style="animation-delay:-6172ms"/>
+    <use xlink:href="#back" x="180" style="animation-delay:-6172ms"/>
+    <use xlink:href="#back" x="200" style="animation-delay:-6172ms"/>
+    <use xlink:href="#back" x="220" style="animation-delay:-6170ms"/>
+  </g>
+  <g class="stroke" transform="translate(-20 340)">
+    <use xlink:href="#row"/>
+  </g>
+  <g class="stroke" transform="translate(-10 357)">
+    <use xlink:href="#row"/>
+  </g>
+  <g class="stroke" transform="translate(-20 374)">
+    <use xlink:href="#row"/>
+  </g>
+  <g class="stroke" transform="translate(-10 391)">
+    <use xlink:href="#row"/>
+  </g>
+</svg>
